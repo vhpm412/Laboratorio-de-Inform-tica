@@ -33,11 +33,11 @@ Las siguientes capturas muestran el registro de los equipos y la lista de equipo
 
 Registro inicial de tres equipos:
 
-![Registro](capturas/captura1_registro.png)
+![Registro](captura1_registro.png)
 
 Lista de los tres equipos registrados y su estado:
 
-![Lista de equipos](capturas/captura2_lista.png)
+![Registro](captura2_lista.png)
 
 ## Compilar y ejecutar
 ```
